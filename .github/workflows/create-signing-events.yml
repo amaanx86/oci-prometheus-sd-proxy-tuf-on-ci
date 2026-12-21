@@ -20,7 +20,7 @@ jobs:
       GIT_COMMITTER_EMAIL: amaanulhaq.s+ci@outlook.com
     steps:
       - name: Create signing events for offline version bumps
-        uses: theupdateframework/tuf-on-ci/actions/create-signing-events@662382a8295b89a9d538390ce8b9bb85b207a93d # v0.21.0
+        uses: theupdateframework/tuf-on-ci/actions/create-signing-events@93b976c27af00668cb89da60672a51319ed0d595 # v0.22.0
         with:
           token: ${{ secrets.TUF_ON_CI_TOKEN || secrets.GITHUB_TOKEN }}
 
